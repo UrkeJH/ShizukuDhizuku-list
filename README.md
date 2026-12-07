@@ -110,6 +110,8 @@ Shizuku 可以帮助普通应用借助一个由 app_process 启动的 Java 进�
 
 - [Running Services Monitor](https://github.com/biplobsd/running_services_monitor) `Shizuku` 监控安卓设备上正在运行的服务  <sub><img alt="GitHub last commit (branch)" src="https://img.shields.io/github/last-commit/biplobsd/running_services_monitor?style=flat"></sub>
 
+- [Fern](https://github.com/wized2/Fern) `Shizuku` Offline Material You 系统监控：CPU、RAM、电池、温度、网络、每应用统计与小组件；可选 Shizuku/Root  <sub><img alt="GitHub last commit (branch)" src="https://img.shields.io/github/last-commit/wized2/Fern?style=flat"></sub>
+
 </details>
 
 <details open>
