@@ -25,18 +25,9 @@ Shizuku 可以帮助普通应用借助一个由 app_process 启动的 Java 进�
 
 - [Shizuku(原版)](https://github.com/RikkaApps/Shizuku) <sub><img alt="GitHub last commit (branch)" src="https://img.shields.io/github/last-commit/RikkaApps/Shizuku?style=flat"></sub><sub><img alt="GitHub Repo stars" src="https://img.shields.io/github/stars/RikkaApps/Shizuku?style=social"></sub>
 <details open>
-<summary>Shizuku改版</summary>
+<summary>Shizuku分支</summary>
 
-- [Shizuku(yangFenTuoZi)](https://github.com/yangFenTuoZi/Shizuku) <sub><img alt="GitHub last commit (branch)" src="https://img.shields.io/github/last-commit/yangFenTuoZi/Shizuku?style=flat"></sub><sub><img alt="GitHub Repo stars" src="https://img.shields.io/github/stars/yangFenTuoZi/Shizuku?style=social"></sub>
-    <details>
-    <summary>新增功能</summary>
-
-    - 在 userdebug ROM 上启用 ADB root 权限
-    - 支持非 Root 设备自启动
-    - 支持自定义 ADB TCP/IP 端口
-  
-    </details>
-
+- [Shizuku+](https://github.com/thejaustin/ShizukuPlus) Shizuku 分支，为开发者提供扩展 API，并支持自启动、TCP 模式、Dhizuku <sub><img alt="GitHub last commit (branch)" src="https://img.shields.io/github/last-commit/thejaustin/ShizukuPlus?style=flat"></sub><sub><img alt="GitHub Repo stars" src="https://img.shields.io/github/stars/thejaustin/ShizukuPlus?style=social"></sub>
 
 - [Shizuku(pixincreate)](https://github.com/pixincreate/Shizuku) <sub><img alt="GitHub last commit (branch)" src="https://img.shields.io/github/last-commit/pixincreate/Shizuku?style=flat"></sub><sub><img alt="GitHub Repo stars" src="https://img.shields.io/github/stars/pixincreate/Shizuku?style=social"></sub>
     <details>
@@ -66,11 +57,26 @@ Shizuku 可以帮助普通应用借助一个由 app_process 启动的 Java 进�
 </details open>
 
 <details open>
-    <summary>Shizuku特殊分支</summary>
+    <summary>Shizuku改版</summary>
 
 - [Stellar](https://github.com/roro2239/Stellar) 一个基于 Shizuku 的魔改分支，让应用通过 ADB 或 Root 权限使用系统级 API  <sub><img alt="GitHub last commit (branch)" src="https://img.shields.io/github/last-commit/roro2239/Stellar?style=flat"></sub><sub><img alt="GitHub Repo stars" src="https://img.shields.io/github/stars/roro2239/Stellar?style=social"></sub>
   
 </details open>
+
+- [Shevery](https://github.com/HmnDev-Tech/shevery) <sub><img alt="GitHub last commit (branch)" src="https://img.shields.io/github/last-commit/HmnDev-Tech/shevery?style=flat"></sub><sub><img alt="GitHub Repo stars" src="https://img.shields.io/github/stars/HmnDev-Tech/shevery?style=social"></sub>
+    <details>
+    <summary>新增功能</summary>
+
+   - 使用 Material 3 Expressive 组件、动效、开关和圆角图标设计的 Jetpack Compose 管理器界面。
+   - 此分支采用当前 SDK/构建工具，开展 Android 16/17 目标版本适配工作。
+   - 用于安装和管理 ZIP 模块的 ADB Modules 界面。
+   - 模块功能：`module.prop`、横幅、启用/禁用开关、`action.sh`、受策略控制的 `service.sh`、本地 WebUI、删除、路径检查、大小限制、输出限制和最近运行日志。
+   - 模块策略设置：安全模式、完全访问权限和后台操作控制。
+   - 支持直接安装的模块目录。
+  
+    </details>
+
+- [Shizuku-Next](https://github.com/rushiranpise/Shizuku-Next) 功能丰富的 Shizuku 分支，拥有改进的设置、可靠性、用户界面以及更多启动方式 <sub><img alt="GitHub last commit (branch)" src="https://img.shields.io/github/last-commit/rushiranpise/Shizuku-Next?style=flat"></sub><sub><img alt="GitHub Repo stars" src="https://img.shields.io/github/stars/rushiranpise/Shizuku-Next?style=social"></sub>
 
 ## 支持软件
 <details open>
@@ -110,7 +116,9 @@ Shizuku 可以帮助普通应用借助一个由 app_process 启动的 Java 进�
 
 - [Running Services Monitor](https://github.com/biplobsd/running_services_monitor) `Shizuku` 监控安卓设备上正在运行的服务  <sub><img alt="GitHub last commit (branch)" src="https://img.shields.io/github/last-commit/biplobsd/running_services_monitor?style=flat"></sub>
 
-- [Fern](https://github.com/wized2/Fern) `Shizuku` Offline Material You 系统监控：CPU、RAM、电池、温度、网络、每应用统计与小组件；可选 Shizuku/Root  <sub><img alt="GitHub last commit (branch)" src="https://img.shields.io/github/last-commit/wized2/Fern?style=flat"></sub>
+- [Fern](https://github.com/wized2/Fern) `Shizuku/Root` Offline Material You 系统监控：CPU、RAM、电池、温度、网络、每应用统计与小组件 <sub><img alt="GitHub last commit (branch)" src="https://img.shields.io/github/last-commit/wized2/Fern?style=flat"></sub>
+
+- [TVPilot](https://github.com/mahmutaunal/TVPilot) `Shizuku` 适用于Android TV/Google TV的远程优先系统控制与应用管理工具 <sub><img alt="GitHub last commit (branch)" src="https://img.shields.io/github/last-commit/mahmutaunal/TVPilot?style=flat"></sub>
 
 </details>
 
@@ -137,13 +145,53 @@ Shizuku 可以帮助普通应用借助一个由 app_process 启动的 Java 进�
 <details open>
 <summary style="font-size:18px">文件管理</summary>
 
-- [SD Maid SE](https://github.com/d4rken-org/sdmaid-se) `Shizuku/Root` Android文件管理工具，释放空间和删除不需要的数据 <sub><img alt="GitHub last commit (branch)" src="https://img.shields.io/github/last-commit/d4rken-org/sdmaid-se?style=flat"></sub>
+- [twig](https://github.com/dev2ex/twig) `Shizuku` 体积优先的双栏文件管理器 <sub><img alt="GitHub last commit (branch)" src="https://img.shields.io/github/last-commit/dev2ex/twig?style=flat"></sub>
 
-- [fluffy](https://github.com/mlm-games/fluffy) `Shizuku` 具有强大的存档支持和适合 Android TV 界面的文件管理器 <sub><img alt="GitHub last commit (branch)" src="https://img.shields.io/github/last-commit/mlm-games/fluffy?style=flat"></sub>
+- [MP-Manager](https://github.com/AbdurazaaqMohammed/MP-Manager) `Shizuku` 双栏 Material 文件管理器 <sub><img alt="GitHub last commit (branch)" src="https://img.shields.io/github/last-commit/AbdurazaaqMohammed/MP-Manager?style=flat"></sub>
 
-- [NFile](https://github.com/Senzme/NFile) `Shizuku` 漂亮的文件管理器 <sub><img alt="GitHub last commit (branch)" src="https://img.shields.io/github/last-commit/Senzme/NFile?style=flat"></sub>
+- [Hexora](https://github.com/ZENINXOP/Hexora) `Shizuku` 支持压缩包浏览、内置编辑器和 APK 工具 <sub><img alt="GitHub last commit (branch)" src="https://img.shields.io/github/last-commit/ZENINXOP/Hexora?style=flat"></sub>
 
-- [ZenFile](https://github.com/l930203811/ZenFile) `Shizuku` 现代化安卓文件管理器 <sub><img alt="GitHub last commit (branch)" src="https://img.shields.io/github/last-commit/l930203811/ZenFile?style=flat"></sub>
+- [RippleFiles](https://github.com/GokulSB/RippleFiles-FileManager) `Shizuku` Expressive Material 文件管理器，支持本地和云存储 <sub><img alt="GitHub last commit (branch)" src="https://img.shields.io/github/last-commit/GokulSB/RippleFiles-FileManager?style=flat"></sub>
+
+- [XClean](https://github.com/utopiafar/XClean) `Shizuku` 基于规则的清理工具,用于清除应用垃圾 <sub><img alt="GitHub last commit (branch)" src="https://img.shields.io/github/last-commit/utopiafar/XClean?style=flat"></sub>
+
+- [fluffy](https://github.com/mlm-games/fluffy) 专为 Android TV 设计的文件管理器和压缩包查看器 <sub><img alt="GitHub last commit (branch)" src="https://img.shields.io/github/last-commit/mlm-games/fluffy?style=flat"></sub>
+
+- [ZhuFiler](https://github.com/Artzhu86/ZhuFiler) `Shizuku` 开源 Material You 文件管理器 <sub><img alt="GitHub last commit (branch)" src="https://img.shields.io/github/last-commit/Artzhu86/ZhuFiler?style=flat"></sub>
+
+- [NFile](https://github.com/Senzme/NFile) `Shizuku` 文件管理器 <sub><img alt="GitHub last commit (branch)" src="https://img.shields.io/github/last-commit/Senzme/NFile?style=flat"></sub>
+
+- [ZenFile](https://github.com/l930203811/ZenFile) 文件管理器,内置远程文件服务器支持 <sub><img alt="GitHub last commit (branch)" src="https://img.shields.io/github/last-commit/l930203811/ZenFile?style=flat"></sub>
+
+- [Voyager](https://github.com/AlanHuang99/Voyager) `Shizuku` Material Design 3 文件浏览器，支持本地存储、SFTP、FTP、SMB 和 WebDAV <sub><img alt="GitHub last commit (branch)" src="https://img.shields.io/github/last-commit/AlanHuang99/Voyager?style=flat"></sub>
+
+- [FileExplorer](https://github.com/SysAdminDoc/FileExplorer) `Shizuku/Root` 支持本地、root、压缩包、网络共享、云、保险库和存储分析的文件管理器 <sub><img alt="GitHub last commit (branch)" src="https://img.shields.io/github/last-commit/SysAdminDoc/FileExplorer?style=flat"></sub>
+
+- [ROSE](https://github.com/NarayanChetri/ROSE) `Shizuku` 现代化文件管理器，采用 Material 3 UI，支持压缩包、回收站 <sub><img alt="GitHub last commit (branch)" src="https://img.shields.io/github/last-commit/NarayanChetri/ROSE?style=flat"></sub>
+
+- [plain-app](https://github.com/plainhub/plain-app) `Shizuku` 自托管 Web 控制面板，可从浏览器管理文件、媒体、联系人、短信和通话 <sub><img alt="GitHub last commit (branch)" src="https://img.shields.io/github/last-commit/plainhub/plain-app?style=flat"></sub>
+
+- [XFiles](https://github.com/Local1stDotApp/XFiles) `Shizuku` 离线文件管理器，可完整访问文件系统 <sub><img alt="GitHub last commit (branch)" src="https://img.shields.io/github/last-commit/Local1stDotApp/XFiles?style=flat"></sub>
+
+- [SDMaid-SE](https://github.com/d4rken-org/sdmaid-se) `Shizuku/Root` Android最彻底的清理工具 <sub><img alt="GitHub last commit (branch)" src="https://img.shields.io/github/last-commit/d4rken-org/sdmaid-se?style=flat"></sub>
+
+- [immich-cloud-media](https://github.com/Dreaming-Codes/immich-cloud-media) `Shizuku/adb` 云媒体提供程序，在 Android 系统照片选择器中显示自托管的 Immich 媒体库 <sub><img alt="GitHub last commit (branch)" src="https://img.shields.io/github/last-commit/Dreaming-Codes/immich-cloud-media?style=flat"></sub>
+
+- [KArchiver](https://github.com/sysrv64/KArchiver) `Shizuku` 以归档为核心的 Android 文件管理器 <sub><img alt="GitHub last commit (branch)" src="https://img.shields.io/github/last-commit/sysrv64/KArchiver?style=flat"></sub>
+
+- [Buge-Files](https://github.com/BugeStudioTeam/Buge-Files) `Shizuku` Material 3 Expressive 文件管理器 <sub><img alt="GitHub last commit (branch)" src="https://img.shields.io/github/last-commit/BugeStudioTeam/Buge-Files?style=flat"></sub>
+
+- [UnscopeMyData](https://github.com/kiyiyip/UnscopeMyData) `Shizuku` 使用 Shizuku 提升文件访问权限，将应用数据移入/移出分区存储文件夹。 <sub><img alt="GitHub last commit (branch)" src="https://img.shields.io/github/last-commit/kiyiyip/UnscopeMyData?style=flat"></sub>
+
+- [MaterialFiles](https://github.com/zhanghai/MaterialFiles) `Shizuku` 适用于 Android 的 Material Design 文件管理器 <sub><img alt="GitHub last commit (branch)" src="https://img.shields.io/github/last-commit/zhanghai/MaterialFiles?style=flat"></sub>
+
+- [Butler](https://github.com/d4rken-org/butler) `Shizuku/Root` 面向高级用户的快速、私密文件浏览器，具备标签页、回收站、正则搜索、应用管理 <sub><img alt="GitHub last commit (branch)" src="https://img.shields.io/github/last-commit/d4rken-org/butler?style=flat"></sub>
+
+- [sync-to-android-data](https://github.com/kamren-zirger/sync-to-android-data) `Shizuku` 在目标应用打开或关闭时，同步 Android/data 受限文件夹中的文件（导入/导出） <sub><img alt="GitHub last commit (branch)" src="https://img.shields.io/github/last-commit/kamren-zirger/sync-to-android-data?style=flat"></sub>
+
+- [XArchiver](https://github.com/Xtra-Manager-Software/XArchiver) 内置压缩包支持的文件管理器 <sub><img alt="GitHub last commit (branch)" src="https://img.shields.io/github/last-commit/Xtra-Manager-Software/XArchiver?style=flat"></sub>
+
+- [Continuum Explorer (Memories)](https://github.com/johakovi/Continuum-Explorer-Memories) `Shizuku` 面向 DeX、平板和手机的主机级多媒体文件管理器 <sub><img alt="GitHub last commit (branch)" src="https://img.shields.io/github/last-commit/johakovi/Continuum-Explorer-Memories?style=flat"></sub>
 
 </details>
 
@@ -273,7 +321,7 @@ Shizuku 可以帮助普通应用借助一个由 app_process 启动的 Java 进�
 
 
 <details open>
-<summary style="font-size:18px">自动化&AI</summary>
+<summary style="font-size:18px">自动化</summary>
 
 - [AutoJs6](https://github.com/SuperMonster003/AutoJs6) `Shizuku` 支持无障碍服务的 JavaScript 自动化工具  <sub><img alt="GitHub last commit (branch)" src="https://img.shields.io/github/last-commit/SuperMonster003/AutoJs6?style=flat"></sub>
 
@@ -288,12 +336,6 @@ Shizuku 可以帮助普通应用借助一个由 app_process 启动的 Java 进�
 - [DetoxDroid](https://github.com/flxapps/DetoxDroid) `Shizuku` 使用手机而不是让手机利用你   <sub><img alt="GitHub last commit (branch)" src="https://img.shields.io/github/last-commit/flxapps/DetoxDroid?style=flat"></sub>
 
 - [DigiPaws](https://github.com/nethical6/digipaws) `Shizuku` 帮助用户减少屏幕成瘾  <sub><img alt="GitHub last commit (branch)" src="https://img.shields.io/github/last-commit/nethical6/digipaws?style=flat"></sub>
-
-- [Operit](https://github.com/AAswordman/Operit) `Shizuku/Root/adb` 移动端首个功能完备的 AI 智能助手应用,可以用Shizuku执行命令  <sub><img alt="GitHub last commit (branch)" src="https://img.shields.io/github/last-commit/AAswordman/Operit?style=flat"></sub>
-
-- [Open-AutoGLM-Android](https://github.com/xinzezhu/Open-AutoGLM-Android) `Shizuku` 基于 Android 无障碍服务的智能手机自动化助手，使用 AutoGLM 视觉语言模型实现自然语言指令的手机操作  <sub><img alt="GitHub last commit (branch)" src="https://img.shields.io/github/last-commit/xinzezhu/Open-AutoGLM-Android?style=flat"></sub>
-
-- [rish-mcp](https://github.com/turin-dev/rish-mcp) `Shizuku` 从AI中运行Android手机的Shizuku shell作为MCP工具 <sub><img alt="GitHub last commit (branch)" src="https://img.shields.io/github/last-commit/turin-dev/rish-mcp?style=flat"></sub>
 
 - [AutoGLM](https://github.com/iamr0s/Ruto-GLM) `Shizuku` 强大的 Android 自动化和多任务框架 <sub><img alt="GitHub last commit (branch)" src="https://img.shields.io/github/last-commit/iamr0s/Ruto-GLM?style=flat"></sub>
 </details>
@@ -405,6 +447,51 @@ Shizuku 可以帮助普通应用借助一个由 app_process 启动的 Java 进�
 - [TitanPad](https://github.com/sztupy/TitanPad) `Shizuku` 键盘的电容传感器当作触控板，在屏幕上移动虚拟鼠标等 <sub><img alt="GitHub last commit (branch)" src="https://img.shields.io/github/last-commit/sztupy/TitanPad?style=flat"></sub>
 
 - [Pastiera](https://github.com/palsoftware/pastiera) `Shizuku` 专为PKB设备设计的安卓键盘 <sub><img alt="GitHub last commit (branch)" src="https://img.shields.io/github/last-commit/palsoftware/pastiera?style=flat"></sub>
+
+</details>
+
+<details open>
+<summary style="font-size:18px">AI agents</summary>
+
+- [OpenCyvis](https://github.com/opencyvis/opencyvis-phone) `Shizuku` 开源AI手机助手，能识别屏幕并根据自然语言任务操作应用，可在后台运行 <sub><img alt="GitHub last commit (branch)" src="https://img.shields.io/github/last-commit/opencyvis/opencyvis-phone?style=flat"></sub>
+
+- [ClawGUI](https://github.com/ZJU-REAL/ClawGUI) `Shizuku` 设备端 GUI 智能体运行器 <sub><img alt="GitHub last commit (branch)" src="https://img.shields.io/github/last-commit/ZJU-REAL/ClawGUI?style=flat"></sub>
+
+- [roubao](https://github.com/Turbo1123/roubao) `Shizuku` 基于视觉语言模型的开源设备端 AI 手机自动化助手 <sub><img alt="GitHub last commit (branch)" src="https://img.shields.io/github/last-commit/Turbo1123/roubao?style=flat"></sub>
+
+- [Zafiro](https://github.com/niki914/zafiro) `Shizuku` 自带API Key的AI智能体 <sub><img alt="GitHub last commit (branch)" src="https://img.shields.io/github/last-commit/niki914/zafiro?style=flat"></sub>
+
+- [OmniBot](https://github.com/omnimind-ai/OmniBot) `Shizuku` 设备端 AI 智能体，具备终端、网页浏览、设备控制和系统集成能力 <sub><img alt="GitHub last commit (branch)" src="https://img.shields.io/github/last-commit/omnimind-ai/OmniBot?style=flat"></sub>
+
+- [Verdroid](https://github.com/chr243/Verdroid) - 设备端AI智能体  <sub><img alt="GitHub last commit (branch)" src="https://img.shields.io/github/last-commit/chr243/Verdroid?style=flat"></sub>
+
+- [DeepSeek Harness for Android](https://github.com/guzhou079-arch/deepseek-harness-android) `Shizuku` 将 DeepSeek Harness 智能体运行时和 21 个内置技能打包为 APK <sub><img alt="GitHub last commit (branch)" src="https://img.shields.io/github/last-commit/guzhou079-arch/deepseek-harness-android?style=flat"></sub>
+
+- [talon](https://github.com/thefalconry/talon) `Shizuku` 面向 Telegram/Discord/Teams/终端的跨平台智能体AI框架 <sub><img alt="GitHub last commit (branch)" src="https://img.shields.io/github/last-commit/thefalconry/talon?style=flat"></sub>
+
+- [AutoXiao'er](https://github.com/Joy-word/AutoXiaoer) `Shizuku` 在安卓机器上 7*24h 的伙伴，像人一样基于视觉操作手机 <sub><img alt="GitHub last commit (branch)" src="https://img.shields.io/github/last-commit/Joy-word/AutoXiaoer?style=flat"></sub>
+
+- [rish-mcp](https://github.com/turin-dev/rish-mcp) `Shizuku` 通过出站 WebSocket 中继，将 Android 设备的 Shizuku shell 作为 MCP `run_shell` 工具提供给 AI<sub><img alt="GitHub last commit (branch)" src="https://img.shields.io/github/last-commit/turin-dev/rish-mcp?style=flat"></sub>
+
+- [Aether](https://github.com/Zhou-Shilin/Aether) `Shizuku` 本地化、可扩展的通用 AI 智能体，适用于 Android、iOS 和 macOS <sub><img alt="GitHub last commit (branch)" src="https://img.shields.io/github/last-commit/Zhou-Shilin/Aether?style=flat"></sub>
+
+- [OpenDroid](https://github.com/JMAN730/opendroid) `Shizuku` 开源自主式设备端AI智能体,通过屏幕自动化规划并执行多步骤任务 <sub><img alt="GitHub last commit (branch)" src="https://img.shields.io/github/last-commit/JMAN730/opendroid?style=flat"></sub>
+
+- [Hermes Agent](https://github.com/adybag14-cyber/hermes-agent) `Shizuku` Hermes Agent 的 Android 移植版 <sub><img alt="GitHub last commit (branch)" src="https://img.shields.io/github/last-commit/adybag14-cyber/hermes-agent?style=flat"></sub>
+
+- [Virtual Screen](https://github.com/lejw0925/android-virtual-screen) `Shizuku` 为 AI 智能体提供专属 Android 显示器，使其在你继续使用主屏幕的同时启动并操作应用 <sub><img alt="GitHub last commit (branch)" src="https://img.shields.io/github/last-commit/lejw0925/android-virtual-screen?style=flat"></sub>
+
+- [OpenMinis](https://github.com/OpenMinis/OpenMinis) `Shizuku` AI智能体，具备 Linux shell、浏览器自动化 <sub><img alt="GitHub last commit (branch)" src="https://img.shields.io/github/last-commit/OpenMinis/OpenMinis?style=flat"></sub>
+
+- [AndroidHarness](https://github.com/Sanuu7/AndroidHarness) `Shizuku` 设备端编程智能体 <sub><img alt="GitHub last commit (branch)" src="https://img.shields.io/github/last-commit/Sanuu7/AndroidHarness?style=flat"></sub>
+
+- [Operit AI](https://github.com/AAswordman/Operit) `Shizuku` Android最强大的AI智能体与AI聊天软件 <sub><img alt="GitHub last commit (branch)" src="https://img.shields.io/github/last-commit/AAswordman/Operit?style=flat"></sub>
+
+- [Open-AutoGLM-Android](https://github.com/xinzezhu/Open-AutoGLM-Android/blob/main/README_EN.md) `Shizuku` 使用 AutoGLM 视觉语言模型在设备上自动执行操作 <sub><img alt="GitHub last commit (branch)" src="https://img.shields.io/github/last-commit/xinzezhu/Open-AutoGLM-Android?style=flat"></sub>
+
+- [Ruto-GLM](https://github.com/iamr0s/Ruto-GLM/blob/main/README_en.md) `Shizuku` 基于AutoGLM的自动化与多任务框架 `Apache 2.0` <sub><img alt="GitHub last commit (branch)" src="https://img.shields.io/github/last-commit/iamr0s/Ruto-GLM?style=flat"></sub>
+
+- [Agent-VScreen](https://github.com/kilolonion/agent-vscreen) `Shizuku` 为手机、电脑或云端上的任意 AI 智能体提供专属后台虚拟显示器 <sub><img alt="GitHub last commit (branch)" src="https://img.shields.io/github/last-commit/kilolonion/agent-vscreen?style=flat"></sub>
 
 </details>
 
