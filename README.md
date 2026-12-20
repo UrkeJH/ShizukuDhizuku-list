@@ -487,9 +487,9 @@ Shizuku 可以帮助普通应用借助一个由 app_process 启动的 Java 进�
 
 - [Operit AI](https://github.com/AAswordman/Operit) `Shizuku` Android最强大的AI智能体与AI聊天软件 <sub><img alt="GitHub last commit (branch)" src="https://img.shields.io/github/last-commit/AAswordman/Operit?style=flat"></sub>
 
-- [Open-AutoGLM-Android](https://github.com/xinzezhu/Open-AutoGLM-Android/blob/main/README_EN.md) `Shizuku` 使用 AutoGLM 视觉语言模型在设备上自动执行操作 <sub><img alt="GitHub last commit (branch)" src="https://img.shields.io/github/last-commit/xinzezhu/Open-AutoGLM-Android?style=flat"></sub>
+- [Open-AutoGLM-Android](https://github.com/xinzezhu/Open-AutoGLM-Android) `Shizuku` 使用 AutoGLM 视觉语言模型在设备上自动执行操作 <sub><img alt="GitHub last commit (branch)" src="https://img.shields.io/github/last-commit/xinzezhu/Open-AutoGLM-Android?style=flat"></sub>
 
-- [Ruto-GLM](https://github.com/iamr0s/Ruto-GLM/blob/main/README_en.md) `Shizuku` 基于AutoGLM的自动化与多任务框架 `Apache 2.0` <sub><img alt="GitHub last commit (branch)" src="https://img.shields.io/github/last-commit/iamr0s/Ruto-GLM?style=flat"></sub>
+- [Ruto-GLM](https://github.com/iamr0s/Ruto-GLM) `Shizuku` 基于AutoGLM的自动化与多任务框架 <sub><img alt="GitHub last commit (branch)" src="https://img.shields.io/github/last-commit/iamr0s/Ruto-GLM?style=flat"></sub>
 
 - [Agent-VScreen](https://github.com/kilolonion/agent-vscreen) `Shizuku` 为手机、电脑或云端上的任意 AI 智能体提供专属后台虚拟显示器 <sub><img alt="GitHub last commit (branch)" src="https://img.shields.io/github/last-commit/kilolonion/agent-vscreen?style=flat"></sub>
 
